@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script id="global-no-browser-popups">
+(function () {
+    window.alert = function () {};
+    window.confirm = function () { return false; };
+    window.prompt = function () { return null; };
+    window.open = function () { return null; };
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Rewards - Kids Fun World</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel='stylesheet' href='css/language-switcher.css'>
+<link rel='stylesheet' href='css/kids-security.css'>
+</head>
+<body>
+<header class="topbar">
+<nav class="navbar container">
+<a class="logo" href="index.html">🌈 KIDS FUN WORLD</a>
+<a class="btn" href="index.html">🏠 Home</a>
+<a class="btn" href="profile.html">👦 Profile</a>
+</nav>
+</header>
+<main class="container section">
+<div class="section-heading">
+<h1 class="section-title">🏆 My Rewards</h1>
+<p>Keep playing, learning and collecting rewards!</p>
+</div>
+<div class="activity-grid">
+<article class="activity-card">
+<span class="world-icon">⭐</span>
+<h2 id="totalPoints">0</h2>
+<p>Total Points</p>
+</article>
+<article class="activity-card">
+<span class="world-icon">🌟</span>
+<h2 id="totalStars">0</h2>
+<p>Total Stars</p>
+</article>
+<article class="activity-card">
+<span class="world-icon">🏅</span>
+<h2 id="totalBadges">0</h2>
+<p>Earned Badges</p>
+</article>
+</div>
+<section class="section">
+<h2 class="section-title">🎖️ My Badges</h2>
+<div id="badgeList" class="activity-grid"></div>
+</section>
+</main>
+<footer class="footer">
+<p>CREATED BY CHANDAN KUMAR</p>
+</footer>
+<script src="js/rewards.js"></script>
+<script src="js/rewards-page.js"></script>
+<script src="js/star-bridge.js"></script>
+<script src='js/child-progress.js'></script>
+<script src='js/language-switcher.js'></script>
+<script src='js/kids-security.js'></script>
+
+
+<script src="js/profile-session.js"></script>
+<script src="js/website-submissions.js"></script>
+<script src="js/supabase-credentials.js"></script>
+<script src="js/kids-profile-cloud-sync.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,10 @@
+﻿node_modules/
+.env
+.env.*
+*.bak
+*.bak.*
+**/*BACKUP*/
+SUPABASE-*.sql
+SUPABASE-*.txt
+SUPABASE-*.ps1
+*.log

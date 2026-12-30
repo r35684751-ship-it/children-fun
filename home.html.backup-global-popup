@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kids Fun World - Home</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/worlds.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel='stylesheet' href='css/language-switcher.css'>
+<link rel='stylesheet' href='css/kids-security.css'>
+</head>
+<body>
+<header class="topbar">
+<nav class="navbar container">
+<a class="logo" href="index.html">🌈 KIDS FUN WORLD</a>
+<a class="btn" href="index.html">🏠 Main Home</a>
+<a class="btn" href="profile.html">👦 My Profile</a>
+<a class="btn" href="rewards.html">🏆 My Rewards</a>
+</nav>
+</header>
+<main class="container section">
+<div class="section-heading">
+<h1 class="section-title">🌟 Welcome to Your Fun World!</h1>
+<p>Play, learn and explore something amazing every day!</p>
+</div>
+<div class="world-grid" id="worldGrid"></div>
+</main>
+<footer class="footer">
+<p>CREATED BY CHANDAN KUMAR</p>
+</footer>
+<script src="js/app.js"></script>
+<script src='js/star-bridge.js'></script>
+<script src='js/child-progress.js'></script>
+<script src='js/language-switcher.js'></script>
+<script src='js/kids-security.js'></script>
+</body>
+</html>
+
+
+

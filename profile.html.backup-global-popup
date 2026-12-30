@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile - Kids Fun World</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel='stylesheet' href='css/language-switcher.css'>
+<link rel='stylesheet' href='css/kids-security.css'>
+</head>
+<body>
+<header class="topbar">
+<nav class="navbar container">
+<a class="logo" href="index.html">🌈 KIDS FUN WORLD</a>
+<a class="btn" href="index.html">🏠 Home</a>
+<a class="btn" href="rewards.html">🏆 Rewards</a>
+</nav>
+</header>
+<main class="container section">
+<div class="section-heading">
+<h1 class="section-title">👦 My Profile</h1>
+<p>Create your own fun profile!</p>
+</div>
+<section class="activity-card">
+<label for="childName">Your Name</label>
+<input id="childName" type="text" maxlength="30" placeholder="Enter your name">
+<label for="childAge">Your Age</label>
+<input id="childAge" type="number" min="4" max="14" placeholder="Age 4 to 14">
+<label for="childAvatar">Choose Your Avatar</label>
+<select id="childAvatar">
+<option value="🦊">🦊 Fox</option>
+<option value="🐼">🐼 Panda</option>
+<option value="🦁">🦁 Lion</option>
+<option value="🐰">🐰 Rabbit</option>
+<option value="🐸">🐸 Frog</option>
+</select>
+<button class="btn" id="saveProfile">Save Profile</button>
+<p id="profileMessage" role="status"></p>
+</section>
+<section class="section">
+<h2 class="section-title">My Profiles</h2>
+<div id="profileList" class="activity-grid"></div>
+</section>
+</main>
+<footer class="footer">
+<p>CREATED BY CHANDAN KUMAR</p>
+</footer>
+<script src="js/profiles.js"></script>
+<script src="js/profile-page.js"></script>
+<script src='js/language-switcher.js'></script>
+<script src='js/kids-security.js'></script>
+</body>
+</html>
+
+

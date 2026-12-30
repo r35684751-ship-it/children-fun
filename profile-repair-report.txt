@@ -1,0 +1,617 @@
+﻿C:\Users\ASUS\Desktop\children\activities\art-studio.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\art-studio.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\art-studio.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\activities\brain.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\brain.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\brain.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\activities\cartoon-cinema.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\cartoon-cinema.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\cartoon-cinema.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\activities\music.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\music.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\music.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\activities\quiz.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\quiz.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\quiz.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\activities\smart-learning.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\smart-learning.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\smart-learning.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\activities\stories.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\activities\stories.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\activities\stories.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\game-js\animals.js : const custom=JSON.parse(localStorage.getItem("kidsCustomAnimals")||"[]");
+C:\Users\ASUS\Desktop\children\game-js\animals.js : const custom=JSON.parse(localStorage.getItem("kidsCustomAnimals")||"[]");
+C:\Users\ASUS\Desktop\children\game-js\animals.js : localStorage.setItem("kidsCustomAnimals",JSON.stringify(custom));
+C:\Users\ASUS\Desktop\children\game-js\cartoon-cinema.js : try { return JSON.parse(localStorage.getItem("kfwCinemaHistory")) || []; }
+C:\Users\ASUS\Desktop\children\game-js\cartoon-cinema.js : let list = JSON.parse(localStorage.getItem("kfwCinemaHistory")) || [];
+C:\Users\ASUS\Desktop\children\game-js\cartoon-cinema.js : localStorage.setItem("kfwCinemaHistory", JSON.stringify(list.slice(0,30)));
+C:\Users\ASUS\Desktop\children\game-js\racing.js : let best = Number(localStorage.getItem("racingBest") || 0);
+C:\Users\ASUS\Desktop\children\game-js\racing.js : localStorage.setItem("racingBest", best);
+C:\Users\ASUS\Desktop\children\games\adventure.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\games\adventure.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\games\adventure.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\games\memory.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\games\memory.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\games\memory.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\games\puzzle.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\games\puzzle.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\games\puzzle.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\games\racing.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\games\racing.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\games\racing.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : const script = document.querySelector('script[src*="profile-session.js"]');
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : function activeProfile() {
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : let id = localStorage.getItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : if (parsed && typeof parsed === "object") id = parsed.id || parsed.profileId;
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : for (const key of ["kidsWorldProfiles", "kidsProfiles"]) {
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : const profiles = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : const found = profiles.find(p => String(p.id) === String(id));
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : if (document.getElementById("kfw-profile-header")) return;
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : const profile = activeProfile();
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : if (!profile || !document.body) return;
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : header.id = "kfw-profile-header";
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : welcome.textContent = (profile.avatar || "🦊") + " Welcome, " + profile.name;
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : location.href = getRootPage("profile.html");
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : #kfw-profile-header{position:sticky;top:0;z-index:999999;
+C:\Users\ASUS\Desktop\children\HEADER_FIX_20261230_000638\profile-session.js : #kfw-profile-header button{background:white;color:#25145f;
+C:\Users\ASUS\Desktop\children\js\active-child.js : const KEY = "kidsWorldProfiles";
+C:\Users\ASUS\Desktop\children\js\active-child.js : const ACTIVE = "kidsActiveProfile";
+C:\Users\ASUS\Desktop\children\js\active-child.js : function showProfile() {
+C:\Users\ASUS\Desktop\children\js\active-child.js : let profiles = [];
+C:\Users\ASUS\Desktop\children\js\active-child.js : try { profiles = JSON.parse(localStorage.getItem(KEY) || "[]"); }
+C:\Users\ASUS\Desktop\children\js\active-child.js : let active = profiles.find(p =>
+C:\Users\ASUS\Desktop\children\js\active-child.js : String(p.id) === String(localStorage.getItem(ACTIVE))
+C:\Users\ASUS\Desktop\children\js\active-child.js : if (!active && profiles.length) {
+C:\Users\ASUS\Desktop\children\js\active-child.js : active = profiles[0];
+C:\Users\ASUS\Desktop\children\js\active-child.js : localStorage.setItem(ACTIVE, String(active.id));
+C:\Users\ASUS\Desktop\children\js\active-child.js : panel.textContent = "👋 Add a child profile to see a personalized dashboard.";
+C:\Users\ASUS\Desktop\children\js\active-child.js : profiles.forEach(p => {
+C:\Users\ASUS\Desktop\children\js\active-child.js : localStorage.setItem(ACTIVE, select.value);
+C:\Users\ASUS\Desktop\children\js\active-child.js : showProfile();
+C:\Users\ASUS\Desktop\children\js\active-child.js : label.textContent = "Switch Child Profile:";
+C:\Users\ASUS\Desktop\children\js\active-child.js : document.addEventListener("DOMContentLoaded", showProfile);
+C:\Users\ASUS\Desktop\children\js\active-child.js : } else showProfile();
+C:\Users\ASUS\Desktop\children\js\activity-report.js : const stars = localStorage.getItem("kidsFunWorldStars") || "0";
+C:\Users\ASUS\Desktop\children\js\activity-report.js : history = JSON.parse(localStorage.getItem("cartoonHistory") || "[]");
+C:\Users\ASUS\Desktop\children\js\activity-report.js : screen = JSON.parse(localStorage.getItem("kidsDailyScreenTime") || "{}");
+C:\Users\ASUS\Desktop\children\js\app.js : let currentLanguage = localStorage.getItem("kidsLanguage") || "en";
+C:\Users\ASUS\Desktop\children\js\app.js : localStorage.setItem("kidsLanguage", currentLanguage);
+C:\Users\ASUS\Desktop\children\js\app.js : document.getElementById("profileBtn")?.addEventListener("click", () => {
+C:\Users\ASUS\Desktop\children\js\app.js : window.location.href = "profile.html";
+C:\Users\ASUS\Desktop\children\js\app.js : window.location.href = "profile.html";
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : "kidsWorldProfiles",
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : "kidsActiveProfile",
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : "kidsStarsByProfile",
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : "kidsProgressByProfile",
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : const v = localStorage.getItem(k);
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : if (syncing || !window.KidsSupabaseClient) return;
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : const client = window.KidsSupabaseClient;
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : if (!localStorage.__kidsSyncInstalled) {
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : const originalSet = localStorage.setItem.bind(localStorage);
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : const originalRemove = localStorage.removeItem.bind(localStorage);
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : const originalClear = localStorage.clear.bind(localStorage);
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : localStorage.setItem = function(k,v) {
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : localStorage.removeItem = function(k) {
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : localStorage.clear = function() {
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : localStorage.setItem("__kidsSyncInstalled","1");
+C:\Users\ASUS\Desktop\children\js\auto-sync.js : const client = window.KidsSupabaseClient;
+C:\Users\ASUS\Desktop\children\js\child-progress.js : const KEY = "kidsProgressByProfile";
+C:\Users\ASUS\Desktop\children\js\child-progress.js : const ACTIVE = "kidsActiveProfile";
+C:\Users\ASUS\Desktop\children\js\child-progress.js : try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+C:\Users\ASUS\Desktop\children\js\child-progress.js : return localStorage.getItem(ACTIVE) || "default";
+C:\Users\ASUS\Desktop\children\js\child-progress.js : localStorage.setItem(KEY, JSON.stringify(data));
+C:\Users\ASUS\Desktop\children\js\child-progress.js : const profiles = (() => {
+C:\Users\ASUS\Desktop\children\js\child-progress.js : try { return JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]"); }
+C:\Users\ASUS\Desktop\children\js\child-progress.js : const child = profiles.find(p => String(p.id) === String(id));
+C:\Users\ASUS\Desktop\children\js\child-progress.js : "👧 " + (child ? child.name : "Guest Profile");
+C:\Users\ASUS\Desktop\children\js\config.js : window.KIDS_SUPABASE_URL = "https://mepbllncjxqkwgvtlvmg.supabase.co";
+C:\Users\ASUS\Desktop\children\js\config.js : window.KIDS_SUPABASE_KEY = "sb_publishable_8DlcXuOAe_yLZOjV_qaNGQ_SNqNPxmU";
+C:\Users\ASUS\Desktop\children\js\config.js : if (window.supabase && window.KIDS_SUPABASE_URL && window.KIDS_SUPABASE_KEY) {
+C:\Users\ASUS\Desktop\children\js\config.js : window.db = window.supabase.createClient(
+C:\Users\ASUS\Desktop\children\js\config.js : window.KIDS_SUPABASE_URL,
+C:\Users\ASUS\Desktop\children\js\config.js : window.KIDS_SUPABASE_KEY
+C:\Users\ASUS\Desktop\children\js\config.js : console.log("KIDS FUN WORLD: Supabase connected successfully.");
+C:\Users\ASUS\Desktop\children\js\config.js : console.error("Supabase library or configuration is missing.");
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : const client = window.db || window.KidsSupabaseClient;
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : throw new Error("Supabase connection not ready");
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : function readProfiles() {
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : for (const key of ["kidsProfiles", "kidsWorldProfiles"]) {
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : const raw = localStorage.getItem(key);
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : : (parsed && Array.isArray(parsed.profiles)
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : ? parsed.profiles
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : async function syncProfiles() {
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : const profiles = readProfiles();
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : if (!profiles.length) return;
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : const rows = profiles.map(p => ({
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : page_name: "Kids Profile",
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : form_name: "Kids Profile",
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : profile_id: String(p.id),
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : record_type: "kids_profile"
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : .upsert(rows, { onConflict: "profile_id" });
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : console.info("Kids profiles synced:", rows.length);
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : console.error("Kids profile sync error:", e.message);
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : timer = setTimeout(syncProfiles, 800);
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : if (this === localStorage &&
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : ["kidsProfiles", "kidsWorldProfiles"].includes(key)) {
+C:\Users\ASUS\Desktop\children\js\kids-profile-cloud-sync.js : window.addEventListener("kids-profile-saved", schedule);
+C:\Users\ASUS\Desktop\children\js\language-switcher.js : "Profile":"प्रोफाइल",
+C:\Users\ASUS\Desktop\children\js\language-switcher.js : "Select Profile":"प्रोफाइल चुनें",
+C:\Users\ASUS\Desktop\children\js\language-switcher.js : let language = localStorage.getItem("kidsWorldLanguage") || "en";
+C:\Users\ASUS\Desktop\children\js\language-switcher.js : localStorage.setItem("kidsWorldLanguage", language);
+C:\Users\ASUS\Desktop\children\js\parent-auth.js : if (oldPin !== localStorage.getItem(KEY)) {
+C:\Users\ASUS\Desktop\children\js\parent-auth.js : localStorage.setItem(KEY, newPin);
+C:\Users\ASUS\Desktop\children\js\parent-auth.js : const saved = localStorage.getItem(KEY);
+C:\Users\ASUS\Desktop\children\js\parent-auth.js : localStorage.setItem(KEY, pin);
+C:\Users\ASUS\Desktop\children\js\parent-auth.js : showLock(!localStorage.getItem(KEY));
+C:\Users\ASUS\Desktop\children\js\parent-lock.js : const savedPin = localStorage.getItem(KEY);
+C:\Users\ASUS\Desktop\children\js\parent-lock.js : if (!localStorage.getItem(KEY)) {
+C:\Users\ASUS\Desktop\children\js\parent-lock.js : localStorage.setItem(KEY, pin);
+C:\Users\ASUS\Desktop\children\js\parent-lock.js : } else if (pin !== localStorage.getItem(KEY)) {
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : try { return JSON.parse(localStorage.getItem(key) || "null"); }
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : const activeId = localStorage.getItem("kidsActiveProfile") || "default";
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : function activeProfile() {
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : const profiles = get("kidsWorldProfiles") || [];
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : return Array.isArray(profiles)
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : ? profiles.find(p => String(p.id) === String(activeId)) ||
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : profiles.find(p => String(p.name) === String(activeId))
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : const all = get("kidsProgressByProfile") || {};
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : const profile = activeProfile();
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : const stars = get("kidsStarsByProfile") || {};
+C:\Users\ASUS\Desktop\children\js\parent-overview.js : (profile ? profile.name : "Default Profile");
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : const KEY = "kidsWorldProfiles";
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : const ACTIVE = "kidsActiveProfile";
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : try { return JSON.parse(localStorage.getItem(KEY) || "[]"); }
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : const list = document.getElementById("child-profile-list");
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : const profiles = read();
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : const active = localStorage.getItem(ACTIVE);
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : if (!profiles.length) {
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : list.textContent = "No child profiles added yet.";
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : profiles.forEach(child => {
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : status.textContent = String(active) === String(child.id) ? "⭐ Active Profile" : "Child Profile";
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : localStorage.setItem(ACTIVE, String(child.id));
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : localStorage.setItem(KEY, JSON.stringify(updated));
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : if (!confirm("Delete this child profile?")) return;
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : localStorage.setItem(KEY, JSON.stringify(updated));
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : if (String(localStorage.getItem(ACTIVE)) === String(child.id)) {
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : localStorage.removeItem(ACTIVE);
+C:\Users\ASUS\Desktop\children\js\parent-profiles.js : if (!document.getElementById("child-profile-list")) return;
+C:\Users\ASUS\Desktop\children\js\parent-security-extra.js : if (oldPin !== localStorage.getItem(KEY)) {
+C:\Users\ASUS\Desktop\children\js\parent-security-extra.js : localStorage.setItem(KEY, newPin);
+C:\Users\ASUS\Desktop\children\js\parent.js : try { return JSON.parse(localStorage.getItem(key) || "[]"); }
+C:\Users\ASUS\Desktop\children\js\parent.js : localStorage.getItem("kidsFunWorldStars") || "0";
+C:\Users\ASUS\Desktop\children\js\profile-page.js : function readProfiles(key) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const data = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : function writeProfiles(key, data) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : localStorage.setItem(key, JSON.stringify(data));
+C:\Users\ASUS\Desktop\children\js\profile-page.js : function deleteProfile(id) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const profiles = readProfiles("kidsProfiles");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const profile = profiles.find(p => String(p.id) === String(id));
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (!profile) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : alert("Profile not found. Please refresh the page.");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (!confirm("Permanently delete " + profile.name + "'s profile?")) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const remaining = profiles.filter(p => String(p.id) !== String(id));
+C:\Users\ASUS\Desktop\children\js\profile-page.js : writeProfiles("kidsProfiles", remaining);
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const world = readProfiles("kidsWorldProfiles");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : writeProfiles(
+C:\Users\ASUS\Desktop\children\js\profile-page.js : "kidsWorldProfiles",
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (String(localStorage.getItem("kidsActiveProfile")) === String(id)) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (window.KidsProfiles) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : window.KidsProfiles.profiles = remaining;
+C:\Users\ASUS\Desktop\children\js\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const message = document.getElementById("profileMessage");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : message.textContent = profile.name + "'s profile deleted successfully.";
+C:\Users\ASUS\Desktop\children\js\profile-page.js : function openProfile(profile) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : localStorage.setItem("kidsActiveProfile", String(profile.id));
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const world = readProfiles("kidsWorldProfiles")
+C:\Users\ASUS\Desktop\children\js\profile-page.js : .filter(p => String(p.id) !== String(profile.id));
+C:\Users\ASUS\Desktop\children\js\profile-page.js : world.push(profile);
+C:\Users\ASUS\Desktop\children\js\profile-page.js : writeProfiles("kidsWorldProfiles", world);
+C:\Users\ASUS\Desktop\children\js\profile-page.js : function renderProfiles() {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const list = document.getElementById("profileList");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const profiles = readProfiles("kidsProfiles");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (!profiles.length) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : empty.textContent = "No profiles saved yet. Create your first profile!";
+C:\Users\ASUS\Desktop\children\js\profile-page.js : profiles.forEach(profile => {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : heading.textContent = (profile.avatar || "🦊") + " " + profile.name;
+C:\Users\ASUS\Desktop\children\js\profile-page.js : age.textContent = "Age: " + profile.age;
+C:\Users\ASUS\Desktop\children\js\profile-page.js : open.textContent = "👤 Open My Profile";
+C:\Users\ASUS\Desktop\children\js\profile-page.js : openProfile(profile);
+C:\Users\ASUS\Desktop\children\js\profile-page.js : del.textContent = "🗑️ Delete Profile";
+C:\Users\ASUS\Desktop\children\js\profile-page.js : deleteProfile(profile.id);
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const saveButton = document.getElementById("saveProfile");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const message = document.getElementById("profileMessage");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (!window.KidsProfiles || !window.KidsProfiles.add(name, age, avatar)) {
+C:\Users\ASUS\Desktop\children\js\profile-page.js : if (message) message.textContent = "Could not save profile. Please try again.";
+C:\Users\ASUS\Desktop\children\js\profile-page.js : const profiles = readProfiles("kidsProfiles");
+C:\Users\ASUS\Desktop\children\js\profile-page.js : openProfile(profiles[profiles.length - 1]);
+C:\Users\ASUS\Desktop\children\js\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\js\profile-session.js : function getProfile() {
+C:\Users\ASUS\Desktop\children\js\profile-session.js : let id = localStorage.getItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\js\profile-session.js : if (parsed && typeof parsed === "object") id = parsed.id || parsed.profileId;
+C:\Users\ASUS\Desktop\children\js\profile-session.js : for (const key of ["kidsWorldProfiles", "kidsProfiles"]) {
+C:\Users\ASUS\Desktop\children\js\profile-session.js : const profiles = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\js\profile-session.js : const p = profiles.find(x => String(x.id) === String(id));
+C:\Users\ASUS\Desktop\children\js\profile-session.js : document.getElementById("kfw-profile-inline")?.remove();
+C:\Users\ASUS\Desktop\children\js\profile-session.js : document.getElementById("kfw-profile-inline-style")?.remove();
+C:\Users\ASUS\Desktop\children\js\profile-session.js : const profile = getProfile();
+C:\Users\ASUS\Desktop\children\js\profile-session.js : if (!profile) return;
+C:\Users\ASUS\Desktop\children\js\profile-session.js : style.id = "kfw-profile-inline-style";
+C:\Users\ASUS\Desktop\children\js\profile-session.js : #kfw-profile-inline{display:inline-flex!important;align-items:center!important;
+C:\Users\ASUS\Desktop\children\js\profile-session.js : #kfw-profile-inline .kfw-child-name{white-space:nowrap;color:inherit}
+C:\Users\ASUS\Desktop\children\js\profile-session.js : #kfw-profile-inline button{border:0;border-radius:18px;padding:7px 12px;
+C:\Users\ASUS\Desktop\children\js\profile-session.js : group.id = "kfw-profile-inline";
+C:\Users\ASUS\Desktop\children\js\profile-session.js : avatar.textContent = profile.avatar || "🦊";
+C:\Users\ASUS\Desktop\children\js\profile-session.js : name.textContent = "Welcome, " + profile.name;
+C:\Users\ASUS\Desktop\children\js\profile-session.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\js\profile-session.js : const script = document.querySelector('script[src*="profile-session.js"]');
+C:\Users\ASUS\Desktop\children\js\profile-session.js : ? new URL("../profile.html", script.src).href
+C:\Users\ASUS\Desktop\children\js\profile-session.js : : "profile.html";
+C:\Users\ASUS\Desktop\children\js\profile-session.js : if (el.closest("#kfw-profile-inline")) return false;
+C:\Users\ASUS\Desktop\children\js\profile-session.js : return txt === "My Profile" || txt === "👤 My Profile" || txt === "My Profile 👤";
+C:\Users\ASUS\Desktop\children\js\profiles.js : const data = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\js\profiles.js : localStorage.setItem("kidsProfiles", JSON.stringify(api.profiles));
+C:\Users\ASUS\Desktop\children\js\profiles.js : profiles: read("kidsProfiles"),
+C:\Users\ASUS\Desktop\children\js\profiles.js : const profile = {
+C:\Users\ASUS\Desktop\children\js\profiles.js : this.profiles.push(profile);
+C:\Users\ASUS\Desktop\children\js\profiles.js : this.profiles = read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\js\profiles.js : return [...this.profiles];
+C:\Users\ASUS\Desktop\children\js\profiles.js : this.profiles = read("kidsProfiles").filter(p => String(p.id) !== String(id));
+C:\Users\ASUS\Desktop\children\js\profiles.js : window.KidsProfiles = api;
+C:\Users\ASUS\Desktop\children\js\progress.js : data: JSON.parse(localStorage.getItem("kidsProgress") || '{"gamesPlayed":0,"activitiesCompleted":0,"history":[]}'),
+C:\Users\ASUS\Desktop\children\js\progress.js : localStorage.setItem("kidsProgress", JSON.stringify(this.data));
+C:\Users\ASUS\Desktop\children\js\rewards.js : data: JSON.parse(localStorage.getItem("kidsRewards") || '{"points":0,"stars":0,"badges":[]}'),
+C:\Users\ASUS\Desktop\children\js\rewards.js : localStorage.setItem("kidsRewards", JSON.stringify(this.data));
+C:\Users\ASUS\Desktop\children\js\screen-limit.js : let limit = Number(localStorage.getItem(KEY) || 30);
+C:\Users\ASUS\Desktop\children\js\screen-limit.js : localStorage.setItem(KEY, String(limit));
+C:\Users\ASUS\Desktop\children\js\screen-limit.js : try { data = JSON.parse(localStorage.getItem("kidsDailyScreenTime") || "{}"); }
+C:\Users\ASUS\Desktop\children\js\screen-limit.js : try { data = JSON.parse(localStorage.getItem("kidsDailyScreenTime") || "{}"); }
+C:\Users\ASUS\Desktop\children\js\screen-time.js : try { data = JSON.parse(localStorage.getItem(KEY) || "{}"); }
+C:\Users\ASUS\Desktop\children\js\screen-time.js : localStorage.setItem(KEY, JSON.stringify({
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : const KEY = "kidsStarsByProfile";
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : const ACTIVE = "kidsActiveProfile";
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : return localStorage.getItem(ACTIVE) || "default";
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : localStorage.setItem(KEY, JSON.stringify(data));
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : detail: { total: data[id()], added: amount, profileId: id() }
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : if (!localStorage.getItem("kidsStarsMigrated")) {
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : const old = Number(localStorage.getItem("kidsFunWorldStars") || 0);
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : localStorage.setItem(KEY, JSON.stringify(data));
+C:\Users\ASUS\Desktop\children\js\star-bridge.js : localStorage.setItem("kidsStarsMigrated", "yes");
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : box.className = "supabase-auth-box";
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : <p id="supabaseAuthStatus" role="status">Connecting to Supabase...</p>
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : const status = document.getElementById("supabaseAuthStatus");
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : if (!window.supabase) {
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : message("Supabase SDK did not load. Check your internet connection.");
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : const client = window.supabase.createClient(
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : "https://mepbllncjxqkwgvtlvmg.supabase.co",
+C:\Users\ASUS\Desktop\children\js\supabase-auth.js : window.KidsSupabaseClient = client;
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : const URL = "https://mepbllncjxqkwgvtlvmg.supabase.co";
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : window.KIDS_SUPABASE_URL = URL;
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : window.KIDS_SUPABASE_KEY = KEY;
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : if (window.supabase && window.supabase.createClient) {
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : const client = window.supabase.createClient(URL, KEY);
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : window.KidsSupabaseClient = client;
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : window.KIDS_SUPABASE_READY = Promise.resolve(client);
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : let script = document.getElementById("kids-supabase-sdk");
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : script.id = "kids-supabase-sdk";
+C:\Users\ASUS\Desktop\children\js\supabase-credentials.js : script.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+C:\Users\ASUS\Desktop\children\js\website-submissions.js : const client = window.db || window.KidsSupabaseClient;
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.js : try { history = JSON.parse(localStorage.getItem("cartoonHistory") || "[]"); } catch(e) {}
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.js : try { progress = JSON.parse(localStorage.getItem("cartoonProgress") || "{}"); } catch(e) {}
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.js : localStorage.setItem("cartoonHistory", JSON.stringify(history));
+C:\Users\ASUS\Desktop\children\new-cinema-build\cartoon-cinema.js : localStorage.setItem("cartoonProgress", JSON.stringify(progress));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const list = $("profileList");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const saveButton = $("saveProfile");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const message = $("profileMessage");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (!list || !window.KidsProfiles) return;
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : function getProfiles() {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : return JSON.parse(localStorage.getItem("kidsProfiles") || "[]");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : function openProfile(profile) {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : localStorage.setItem("kidsActiveProfile", String(profile.id));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : world = JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : world = world.filter(p => String(p.id) !== String(profile.id));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : world.push(profile);
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : localStorage.setItem("kidsWorldProfiles", JSON.stringify(world));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : function renderProfiles() {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const profiles = getProfiles();
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (!profiles.length) {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : empty.textContent = "No profiles saved yet. Create your first profile!";
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : profiles.forEach(profile => {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : heading.textContent = (profile.avatar || "🦊") + " " + profile.name;
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : age.textContent = "Age: " + profile.age;
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : open.textContent = "👤 Open My Profile";
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : open.addEventListener("click", () => openProfile(profile));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : del.dataset.deleteProfileId = String(profile.id);
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : del.textContent = "🗑️ Delete Profile";
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : // One reliable delete handler for every profile card.
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const del = event.target.closest("[data-delete-profile-id]");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const id = del.dataset.deleteProfileId;
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const profiles = getProfiles();
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const profile = profiles.find(p => String(p.id) === id);
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (!profile) {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : alert("Profile not found. Please refresh and try again.");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (!window.confirm("Delete " + profile.name + "'s profile permanently?")) return;
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const remaining = profiles.filter(p => String(p.id) !== id);
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : localStorage.setItem("kidsProfiles", JSON.stringify(remaining));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : world = JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : localStorage.setItem(
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : "kidsWorldProfiles",
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (String(localStorage.getItem("kidsActiveProfile")) === id) {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (window.KidsProfiles) {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : window.KidsProfiles.profiles = remaining;
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (typeof window.KidsProfiles.save === "function") {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : window.KidsProfiles.save();
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (message) message.textContent = profile.name + "'s profile deleted successfully.";
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (window.KidsProfiles.add(name, age, avatar)) {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const all = getProfiles();
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : const profile = all[all.length - 1];
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : if (profile) openProfile(profile);
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <title>My Profile - Kids Fun World</title>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <h1 class="section-title">👦 My Profile</h1>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <p>Create your own fun profile!</p>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <button class="btn" id="saveProfile">Save Profile</button>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <p id="profileMessage" role="status"></p>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <h2 class="section-title">My Profiles</h2>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <div id="profileList" class="activity-grid"></div>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <script src="js/profiles.js"></script>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <script src="js/profile-page.js"></script>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profile.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : const data = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : localStorage.setItem("kidsProfiles", JSON.stringify(api.profiles));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : profiles: read("kidsProfiles"),
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : const profile = {
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : this.profiles.push(profile);
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : this.profiles = read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : return [...this.profiles];
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : this.profiles = read("kidsProfiles").filter(p => String(p.id) !== String(id));
+C:\Users\ASUS\Desktop\children\profile-delete-fix-20261230_001550\profiles.js : window.KidsProfiles = api;
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : const saveButton=document.getElementById("saveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : const message=document.getElementById("profileMessage");
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : const list=document.getElementById("profileList");
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : if(!window.KidsProfiles || !list) return;
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : function openProfile(p){
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : localStorage.setItem("kidsActiveProfile",String(p.id));
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : try{all=JSON.parse(localStorage.getItem("kidsWorldProfiles")||"[]")}catch(e){}
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : localStorage.setItem("kidsWorldProfiles",JSON.stringify(all));
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : window.KidsProfiles.getAll().forEach(p=>{
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : open.textContent="👤 Open My Profile";
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : open.addEventListener("click",()=>openProfile(p));
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : del.textContent="🗑️ Delete Profile";
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : if(!confirm("Delete "+p.name+"'s profile?"))return;
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : window.KidsProfiles.remove(p.id);
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : const w=JSON.parse(localStorage.getItem("kidsWorldProfiles")||"[]").filter(x=>String(x.id)!==String(p.id));
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : localStorage.setItem("kidsWorldProfiles",JSON.stringify(w));
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : if(window.KidsProfiles.add(name,age,avatarInput?avatarInput.value:"🦊")){
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : const p=window.KidsProfiles.getAll().slice(-1)[0];
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-page.js : openProfile(p);
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : function getProfile(){
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : let id=localStorage.getItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : if(x&&typeof x==="object")id=x.id||x.profileId;
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : for(const key of ["kidsWorldProfiles","kidsProfiles"]){
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : const arr=JSON.parse(localStorage.getItem(key)||"[]");
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : document.getElementById("kfw-profile-header")?.remove();
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : document.getElementById("kfw-profile-style")?.remove();
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : const profile=getProfile();
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : if(!profile)return;
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : header.id="kfw-profile-header";
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : avatar.textContent=profile.avatar||"🦊";
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : name.textContent="My Profile · "+profile.name;
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : const script=document.querySelector('script[src*="profile-session.js"]');
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : const target=script?new URL("../profile.html",script.src).href:"profile.html";
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : style.id="kfw-profile-style";
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : #kfw-profile-header{
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : #kfw-profile-header .kfw-identity{
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : #kfw-profile-header .kfw-identity>span:first-child{font-size:23px}
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : #kfw-profile-header .kfw-identity>span:nth-child(2){font-size:14px}
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : #kfw-profile-header button{
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : const oldProfile=document.querySelector(
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : '[class*="profile"],[id*="profile"]'
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : if(oldProfile && oldProfile.parentElement){
+C:\Users\ASUS\Desktop\children\PROFILE_DESIGN_RESTORE_20261230_000915\profile-session.js : oldProfile.parentElement.insertBefore(header,oldProfile);
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const saveButton = document.getElementById("saveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const message = document.getElementById("profileMessage");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const list = document.getElementById("profileList");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (!window.KidsProfiles || !list) return;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : function activateProfile(profile) {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : localStorage.setItem("kidsActiveProfile", String(profile.id));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : let worldProfiles = [];
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : worldProfiles = JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const index = worldProfiles.findIndex(p => String(p.id) === String(profile.id));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (index >= 0) worldProfiles[index] = profile;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : else worldProfiles.push(profile);
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : localStorage.setItem("kidsWorldProfiles", JSON.stringify(worldProfiles));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : function renderProfiles() {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const profiles = window.KidsProfiles.getAll();
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (!profiles.length) {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : empty.textContent = "No profiles saved yet. Create your first profile!";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : profiles.forEach(profile => {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : title.textContent = `${profile.avatar || "🦊"} ${profile.name}`;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : age.textContent = `Age: ${profile.age}`;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : open.textContent = "👤 Open My Profile";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : open.addEventListener("click", () => activateProfile(profile));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : remove.textContent = "🗑️ Delete Profile";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (!confirm(`Delete ${profile.name}'s profile?`)) return;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : window.KidsProfiles.remove(profile.id);
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const worldProfiles = JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]")
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : .filter(p => String(p.id) !== String(profile.id));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : localStorage.setItem("kidsWorldProfiles", JSON.stringify(worldProfiles));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (localStorage.getItem("kidsActiveProfile") === String(profile.id)) {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : message.textContent = "Profile deleted successfully.";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (window.KidsProfiles.add(name, age, avatar)) {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const profiles = window.KidsProfiles.getAll();
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : const profile = profiles[profiles.length - 1];
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : if (profile) {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : activateProfile(profile);
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : message.textContent = "Profile saved. Please open your profile.";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : message.textContent = "Could not save profile. Please try again.";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-page.js : renderProfiles();
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : function getProfile() {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : const active = localStorage.getItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : ? (parsed.id || parsed.profileId)
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : const sources = ["kidsWorldProfiles", "kidsProfiles"];
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : const list = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : console.error("Profile loading error:", e);
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : const script = document.querySelector('script[src*="profile-session.js"]');
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : window.location.replace(getPageUrl("profile.html"));
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : if (document.getElementById("kfw-profile-header")) return;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : const profile = getProfile();
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : if (!profile) return;
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : header.id = "kfw-profile-header";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : <div class="kfw-profile-welcome">
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : <span class="kfw-profile-avatar"></span>
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : <span class="kfw-profile-name"></span>
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : header.querySelector(".kfw-profile-avatar").textContent = profile.avatar || "🦊";
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : header.querySelector(".kfw-profile-name").textContent = "Welcome, " + (profile.name || "Friend");
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : #kfw-profile-header {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : .kfw-profile-welcome {
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : .kfw-profile-avatar { font-size: 27px; }
+C:\Users\ASUS\Desktop\children\PROFILE_FINAL_REPAIR_20261230_000258\profile-session.js : .kfw-profile-name { font-size: 15px; }
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : const saveButton = document.getElementById("saveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : const message = document.getElementById("profileMessage");
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : const list = document.getElementById("profileList");
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : if (!window.KidsProfiles || !list) return;
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : function openProfile(profile) {
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : localStorage.setItem("kidsActiveProfile", String(profile.id));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : try { world = JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]"); } catch {}
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : const index = world.findIndex(p => String(p.id) === String(profile.id));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : if (index >= 0) world[index] = profile;
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : else world.push(profile);
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : localStorage.setItem("kidsWorldProfiles", JSON.stringify(world));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : window.location.assign(new URL("../index.html", document.querySelector('script[src*="profile-page.js"]').src).href);
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : window.KidsProfiles.getAll().forEach(profile => {
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : title.textContent = `${profile.avatar || "🦊"} ${profile.name}`;
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : age.textContent = `Age: ${profile.age}`;
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : open.textContent = "👤 Open My Profile";
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : open.addEventListener("click", () => openProfile(profile));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : remove.textContent = "🗑️ Delete Profile";
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : if (!confirm("Delete " + profile.name + "'s profile?")) return;
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : window.KidsProfiles.remove(profile.id);
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : const world = JSON.parse(localStorage.getItem("kidsWorldProfiles") || "[]")
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : .filter(p => String(p.id) !== String(profile.id));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : localStorage.setItem("kidsWorldProfiles", JSON.stringify(world));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : if (localStorage.getItem("kidsActiveProfile") === String(profile.id))
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : if (window.KidsProfiles.add(name, age, avatar)) {
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : const all = window.KidsProfiles.getAll();
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile-page.js : openProfile(all[all.length - 1]);
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <title>My Profile - Kids Fun World</title>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <h1 class="section-title">ðŸ‘¦ My Profile</h1>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <p>Create your own fun profile!</p>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <button class="btn" id="saveProfile">Save Profile</button>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <p id="profileMessage" role="status"></p>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <h2 class="section-title">My Profiles</h2>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <div id="profileList" class="activity-grid"></div>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <script src="js/profiles.js"></script>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <script src="js/profile-page.js"></script>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profile.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : const data = JSON.parse(localStorage.getItem(key) || "[]");
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : localStorage.setItem("kidsProfiles", JSON.stringify(api.profiles));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : profiles: read("kidsProfiles"),
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : const profile = {
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : this.profiles.push(profile);
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : this.profiles = read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : return [...this.profiles];
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : this.profiles = read("kidsProfiles").filter(p => String(p.id) !== String(id));
+C:\Users\ASUS\Desktop\children\PROFILE_NAV_FIX_20261230_000417\profiles.js : window.KidsProfiles = api;
+C:\Users\ASUS\Desktop\children\worlds\animals.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\animals.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\animals.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\fashion.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\fashion.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\fashion.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\ocean.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\ocean.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\ocean.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\space.html : <script src="../js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\space.html : <script src="../js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\worlds\space.html : <script src="../js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\home.html : <a class="btn" href="profile.html">👦 My Profile</a>
+C:\Users\ASUS\Desktop\children\home.html : <script src="js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\home.html : <script src="js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\home.html : <script src="js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\index.html : <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+C:\Users\ASUS\Desktop\children\index.html : <button class="profile-button" id="profileBtn">
+C:\Users\ASUS\Desktop\children\index.html : 👤 <span data-en="My Profile" data-hi="मेरी प्रोफाइल">My Profile</span>
+C:\Users\ASUS\Desktop\children\index.html : <p data-en="Manage child profiles and explore the profile and rewards area."
+C:\Users\ASUS\Desktop\children\index.html : Manage child profiles and explore the profile and rewards area.
+C:\Users\ASUS\Desktop\children\index.html : <script src="js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\index.html : <script src="js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\index.html : <script src="js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\parent.html : <link rel="stylesheet" href="css/supabase-auth.css">
+C:\Users\ASUS\Desktop\children\parent.html : <script src="js/parent-profiles.js"></script>
+C:\Users\ASUS\Desktop\children\parent.html : <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+C:\Users\ASUS\Desktop\children\parent.html : <script src="js/supabase-auth.js"></script>
+C:\Users\ASUS\Desktop\children\parent.html : <script src="js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\parent.html : <script src="js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\parent.html : <script src="js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\profile.html : <title>My Profiles - Kids Fun World</title>
+C:\Users\ASUS\Desktop\children\profile.html : .profile-card{border:1px solid #e2e8f0;border-radius:15px;padding:18px;margin:14px 0;background:#fafafa}
+C:\Users\ASUS\Desktop\children\profile.html : .profile-card h3{margin:0 0 8px}
+C:\Users\ASUS\Desktop\children\profile.html : #profileMessage{font-weight:bold;color:#15803d}
+C:\Users\ASUS\Desktop\children\profile.html : <p>Manage Your Child Profiles</p>
+C:\Users\ASUS\Desktop\children\profile.html : <h2>✨ Create New Profile</h2>
+C:\Users\ASUS\Desktop\children\profile.html : <button class="save" id="saveProfile" type="button">💾 Save Profile</button>
+C:\Users\ASUS\Desktop\children\profile.html : <p id="profileMessage" role="status"></p>
+C:\Users\ASUS\Desktop\children\profile.html : <h2>👨‍👩‍👧 My Saved Profiles</h2>
+C:\Users\ASUS\Desktop\children\profile.html : <div id="profileList"></div>
+C:\Users\ASUS\Desktop\children\profile.html : const value=JSON.parse(localStorage.getItem(key)||"[]");
+C:\Users\ASUS\Desktop\children\profile.html : localStorage.setItem(key,JSON.stringify(value));
+C:\Users\ASUS\Desktop\children\profile.html : const list=$("profileList");
+C:\Users\ASUS\Desktop\children\profile.html : const profiles=read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\profile.html : if(!profiles.length){
+C:\Users\ASUS\Desktop\children\profile.html : empty.textContent="No saved profiles yet. Create your first profile above!";
+C:\Users\ASUS\Desktop\children\profile.html : profiles.forEach(profile=>{
+C:\Users\ASUS\Desktop\children\profile.html : card.className="profile-card";
+C:\Users\ASUS\Desktop\children\profile.html : heading.textContent=(profile.avatar||profile.icon||"🦊")+" "+profile.name;
+C:\Users\ASUS\Desktop\children\profile.html : age.textContent="Age: "+profile.age;
+C:\Users\ASUS\Desktop\children\profile.html : open.textContent="👤 Open My Profile";
+C:\Users\ASUS\Desktop\children\profile.html : localStorage.setItem("kidsActiveProfile",String(profile.id));
+C:\Users\ASUS\Desktop\children\profile.html : const world=read("kidsWorldProfiles").filter(p=>String(p.id)!==String(profile.id));
+C:\Users\ASUS\Desktop\children\profile.html : world.push(profile);
+C:\Users\ASUS\Desktop\children\profile.html : save("kidsWorldProfiles",world);
+C:\Users\ASUS\Desktop\children\profile.html : del.textContent="🗑️ Delete Profile";
+C:\Users\ASUS\Desktop\children\profile.html : const current=read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\profile.html : const found=current.find(p=>String(p.id)===String(profile.id));
+C:\Users\ASUS\Desktop\children\profile.html : alert("Profile not found. Refresh and try again.");
+C:\Users\ASUS\Desktop\children\profile.html : if(!confirm("Are you sure you want to permanently delete "+found.name+"'s profile?"))return;
+C:\Users\ASUS\Desktop\children\profile.html : save("kidsProfiles",current.filter(p=>String(p.id)!==String(profile.id)));
+C:\Users\ASUS\Desktop\children\profile.html : const world=read("kidsWorldProfiles");
+C:\Users\ASUS\Desktop\children\profile.html : save("kidsWorldProfiles",world.filter(p=>String(p.id)!==String(profile.id)));
+C:\Users\ASUS\Desktop\children\profile.html : if(String(localStorage.getItem("kidsActiveProfile"))===String(profile.id)){
+C:\Users\ASUS\Desktop\children\profile.html : localStorage.removeItem("kidsActiveProfile");
+C:\Users\ASUS\Desktop\children\profile.html : if(window.KidsProfiles){
+C:\Users\ASUS\Desktop\children\profile.html : window.KidsProfiles.profiles=read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\profile.html : $("profileMessage").textContent=found.name+"'s profile deleted successfully!";
+C:\Users\ASUS\Desktop\children\profile.html : alert("Could not delete profile: "+error.message);
+C:\Users\ASUS\Desktop\children\profile.html : $("saveProfile").addEventListener("click",function(){
+C:\Users\ASUS\Desktop\children\profile.html : $("profileMessage").textContent="Please enter a name and age between 4 and 14.";
+C:\Users\ASUS\Desktop\children\profile.html : const profiles=read("kidsProfiles");
+C:\Users\ASUS\Desktop\children\profile.html : const profile={
+C:\Users\ASUS\Desktop\children\profile.html : profiles.push(profile);
+C:\Users\ASUS\Desktop\children\profile.html : save("kidsProfiles",profiles);
+C:\Users\ASUS\Desktop\children\profile.html : const world=read("kidsWorldProfiles");
+C:\Users\ASUS\Desktop\children\profile.html : world.push(profile);
+C:\Users\ASUS\Desktop\children\profile.html : save("kidsWorldProfiles",world);
+C:\Users\ASUS\Desktop\children\profile.html : localStorage.setItem("kidsActiveProfile",String(profile.id));
+C:\Users\ASUS\Desktop\children\profile.html : $("profileMessage").textContent="Could not save: "+error.message;
+C:\Users\ASUS\Desktop\children\profile.html : <script src="js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\profile.html : <script src="js/kids-profile-cloud-sync.js"></script>
+C:\Users\ASUS\Desktop\children\rewards.html : <a class="btn" href="profile.html">👦 Profile</a>
+C:\Users\ASUS\Desktop\children\rewards.html : <script src="js/profile-session.js"></script>
+C:\Users\ASUS\Desktop\children\rewards.html : <script src="js/supabase-credentials.js"></script>
+C:\Users\ASUS\Desktop\children\rewards.html : <script src="js/kids-profile-cloud-sync.js"></script>

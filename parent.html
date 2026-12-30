@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script id="global-no-browser-popups">
+(function () {
+    window.alert = function () {};
+    window.confirm = function () { return false; };
+    window.prompt = function () { return null; };
+    window.open = function () { return null; };
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parent Dashboard | Kids Fun World</title>
+<link rel="stylesheet" href="css/parent.css">
+<link rel="stylesheet" href="css/parent-overview.css">
+<link rel='stylesheet' href='css/language-switcher.css'>
+<link rel="stylesheet" href="css/supabase-auth.css">
+<link rel="stylesheet" href="css/cloud-backup.css">
+<link rel="stylesheet" href="css/auto-sync.css">
+<link rel='stylesheet' href='css/kids-security.css'>
+</head>
+<body>
+<header>
+  <a href="index.html">🏠 Home</a>
+  <h1>👨‍👩‍👧 Parent Dashboard</h1>
+  <p>बच्चे की Learning और Activity की जानकारी</p>
+</header>
+<main>
+  <section class="cards">
+    <article><span>⭐</span><h2 id="stars">0</h2><p>Total Stars</p></article>
+    <article><span>📺</span><h2 id="videos">0</h2><p>Watched Videos</p></article>
+    <article><span>📚</span><h2 id="stories">0</h2><p>Learning History</p></article>
+  </section>
+  <section class="panel">
+    <h2>📺 Recently Watched</h2>
+    <div id="history">No viewing history found yet.</div>
+  </section>
+  <section class="panel">
+    <h2>🛡️ Parent Safety Tips</h2>
+    <ul>
+      <li>बच्चे के साथ समय-समय पर गतिविधियाँ देखें।</li>
+      <li>स्क्रीन टाइम के बीच ब्रेक दिलाएँ।</li>
+      <li>बच्चे को अपना फोन नंबर या पता साझा न करने दें।</li>
+      <li>बच्चे के लिए उम्र के अनुसार सामग्री चुनें।</li>
+    </ul>
+  </section>
+</main>
+<script src="js/parent.js"></script>
+<script src='js/screen-time.js'></script>
+<script src="js/activity-report.js"></script>
+<script src="js/screen-limit.js"></script>
+
+
+<script src="js/parent-auth.js"></script>
+<script src="js/parent-profiles.js"></script>
+<script src="js/active-child.js"></script>
+<script src='js/star-bridge.js'></script>
+<script src='js/child-progress.js'></script>
+<script src="js/parent-overview.js"></script>
+<script src='js/language-switcher.js'></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-auth.js"></script>
+<script src="js/cloud-backup.js"></script>
+<script src="js/auto-sync.js"></script>
+<script src='js/kids-security.js'></script>
+
+<script src="js/profile-session.js"></script>
+<script src="js/website-submissions.js"></script>
+<script src="js/supabase-credentials.js"></script>
+<script src="js/kids-profile-cloud-sync.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

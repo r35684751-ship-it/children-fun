@@ -1,0 +1,752 @@
+﻿
+========== js\profile-page.js ==========
+(function () {
+    "use strict";
+
+    function readProfiles(key) {
+        try {
+            const data = JSON.parse(localStorage.getItem(key) || "[]");
+            return Array.isArray(data) ? data : [];
+        } catch (e) {
+            return [];
+        }
+    }
+
+    function writeProfiles(key, data) {
+        localStorage.setItem(key, JSON.stringify(data));
+    }
+
+    function deleteProfile(id) {
+        const profiles = readProfiles("kidsProfiles");
+        const profile = profiles.find(p => String(p.id) === String(id));
+
+        if (!profile) {
+            alert("Profile not found. Please refresh the page.");
+            return;
+        }
+
+        if (!confirm("Permanently delete " + profile.name + "'s profile?")) {
+            return;
+        }
+
+        const remaining = profiles.filter(p => String(p.id) !== String(id));
+
+        writeProfiles("kidsProfiles", remaining);
+
+        const world = readProfiles("kidsWorldProfiles");
+        writeProfiles(
+            "kidsWorldProfiles",
+            world.filter(p => String(p.id) !== String(id))
+        );
+
+        if (String(localStorage.getItem("kidsActiveProfile")) === String(id)) {
+            localStorage.removeItem("kidsActiveProfile");
+        }
+
+        if (window.KidsProfiles) {
+            window.KidsProfiles.profiles = remaining;
+        }
+
+        renderProfiles();
+
+        const message = document.getElementById("profileMessage");
+        if (message) {
+            message.textContent = profile.name + "'s profile deleted successfully.";
+        }
+    }
+
+    function openProfile(profile) {
+        localStorage.setItem("kidsActiveProfile", String(profile.id));
+
+        const world = readProfiles("kidsWorldProfiles")
+            .filter(p => String(p.id) !== String(profile.id));
+
+        world.push(profile);
+        writeProfiles("kidsWorldProfiles", world);
+
+        window.location.href = "index.html";
+    }
+
+    function renderProfiles() {
+        const list = document.getElementById("profileList");
+        if (!list) return;
+
+        list.replaceChildren();
+
+        const profiles = readProfiles("kidsProfiles");
+
+        if (!profiles.length) {
+            const empty = document.createElement("p");
+            empty.textContent = "No profiles saved yet. Create your first profile!";
+            list.appendChild(empty);
+            return;
+        }
+
+        profiles.forEach(profile => {
+            const card = document.createElement("article");
+            card.className = "activity-card";
+            card.style.cssText = "padding:18px;margin:12px 0;border-radius:16px;";
+
+            const heading = document.createElement("h3");
+            heading.textContent = (profile.avatar || "🦊") + " " + profile.name;
+
+            const age = document.createElement("p");
+            age.textContent = "Age: " + profile.age;
+
+            const actions = document.createElement("div");
+            actions.style.cssText = "display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;";
+
+            const open = document.createElement("button");
+            open.type = "button";
+            open.textContent = "👤 Open My Profile";
+            open.style.cssText = "background:#2563eb;color:white;border:0;border-radius:10px;padding:11px 18px;font-weight:bold;cursor:pointer;";
+            open.onclick = function () {
+                openProfile(profile);
+            };
+
+            const del = document.createElement("button");
+            del.type = "button";
+            del.textContent = "🗑️ Delete Profile";
+            del.style.cssText = "background:#dc2626;color:white;border:0;border-radius:10px;padding:11px 18px;font-weight:bold;cursor:pointer;";
+            del.onclick = function () {
+                deleteProfile(profile.id);
+            };
+
+            actions.append(open, del);
+            card.append(heading, age, actions);
+            list.appendChild(card);
+        });
+    }
+
+    function start() {
+        const saveButton = document.getElementById("saveProfile");
+
+        if (saveButton) {
+            saveButton.onclick = function (event) {
+                event.preventDefault();
+
+                const name = document.getElementById("childName").value.trim();
+                const age = Number(document.getElementById("childAge").value);
+                const avatar = document.getElementById("childAvatar").value;
+                const message = document.getElementById("profileMessage");
+
+                if (!name || !Number.isInteger(age) || age < 4 || age > 14) {
+                    if (message) message.textContent = "Enter a name and age between 4 and 14.";
+                    return;
+                }
+
+                if (!window.KidsProfiles || !window.KidsProfiles.add(name, age, avatar)) {
+                    if (message) message.textContent = "Could not save profile. Please try again.";
+                    return;
+                }
+
+                const profiles = readProfiles("kidsProfiles");
+                openProfile(profiles[profiles.length - 1]);
+            };
+        }
+
+        renderProfiles();
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", start);
+    } else {
+        start();
+    }
+})();
+
+
+========== js\parent-profiles.js ==========
+(function () {
+  const KEY = "kidsWorldProfiles";
+  const ACTIVE = "kidsActiveProfile";
+
+  const read = () => {
+    try { return JSON.parse(localStorage.getItem(KEY) || "[]"); }
+    catch { return []; }
+  };
+
+  function render() {
+    const list = document.getElementById("child-profile-list");
+    if (!list) return;
+
+    list.innerHTML = "";
+    const profiles = read();
+    const active = localStorage.getItem(ACTIVE);
+
+    if (!profiles.length) {
+      list.textContent = "No child profiles added yet.";
+      return;
+    }
+
+    profiles.forEach(child => {
+      const card = document.createElement("article");
+      card.style.cssText = "padding:16px;margin:12px 0;background:#f4f1ff;border-radius:15px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap";
+
+      const info = document.createElement("div");
+      const heading = document.createElement("strong");
+      heading.textContent = "👧 " + child.name;
+      const age = document.createElement("p");
+      age.textContent = "Age: " + child.age + " years";
+      const status = document.createElement("small");
+      status.textContent = String(active) === String(child.id) ? "⭐ Active Profile" : "Child Profile";
+      info.append(heading, age, status);
+
+      const actions = document.createElement("div");
+      actions.style.cssText = "display:flex;gap:7px;flex-wrap:wrap";
+
+      function makeButton(label, color, action) {
+        const btn = document.createElement("button");
+        btn.textContent = label;
+        btn.style.cssText = `padding:9px;border:0;border-radius:9px;background:${color};color:white;cursor:pointer`;
+        btn.onclick = action;
+        actions.appendChild(btn);
+      }
+
+      makeButton("⭐ Select", "#7657df", () => {
+        localStorage.setItem(ACTIVE, String(child.id));
+        render();
+      });
+
+      makeButton("✏️ Edit", "#159b91", () => {
+        const name = prompt("Enter child's name:", child.name);
+        if (name === null) return;
+        const ageValue = prompt("Enter age (4 to 14):", child.age);
+        if (ageValue === null) return;
+        const age = Number(ageValue);
+        if (!name.trim() || !Number.isInteger(age) || age < 4 || age > 14) {
+          alert("Enter a valid name and age from 4 to 14.");
+          return;
+        }
+        const updated = read().map(p =>
+          p.id === child.id ? {...p, name:name.trim(), age} : p
+        );
+        localStorage.setItem(KEY, JSON.stringify(updated));
+        render();
+      });
+
+      makeButton("🗑️ Delete", "#e75d78", () => {
+        if (!confirm("Delete this child profile?")) return;
+        const updated = read().filter(p => p.id !== child.id);
+        localStorage.setItem(KEY, JSON.stringify(updated));
+        if (String(localStorage.getItem(ACTIVE)) === String(child.id)) {
+          localStorage.removeItem(ACTIVE);
+        }
+        render();
+      });
+
+      card.append(info, actions);
+      list.appendChild(card);
+    });
+  }
+
+  function start() {
+    if (!location.pathname.endsWith("parent.html")) return;
+    if (!document.getElementById("child-profile-list")) return;
+    render();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else start();
+})();
+
+
+========== js\config.js ==========
+window.KIDS_SUPABASE_URL = "https://mepbllncjxqkwgvtlvmg.supabase.co";
+window.KIDS_SUPABASE_KEY = "[KEY HIDDEN]";
+
+if (window.supabase && window.KIDS_SUPABASE_URL && window.KIDS_SUPABASE_KEY) {
+    window.db = window.supabase.createClient(
+        window.KIDS_SUPABASE_URL,
+        window.KIDS_SUPABASE_KEY
+    );
+    console.log("KIDS FUN WORLD: Supabase connected successfully.");
+} else {
+    console.error("Supabase library or configuration is missing.");
+}
+
+
+========== js\auto-sync.js ==========
+(() => {
+"use strict";
+
+const KEYS = [
+ "kidsWorldProfiles",
+ "kidsActiveProfile",
+ "kidsStarsByProfile",
+ "kidsFunWorldStars",
+ "kidsStarsMigrated",
+ "kidsProgressByProfile",
+ "cartoonHistory",
+ "kfwCinemaHistory",
+ "cartoonProgress",
+ "kidsDailyScreenTime",
+ "kidsWorldLanguage"
+];
+
+let timer = null;
+let syncing = false;
+let lastSync = 0;
+
+function status(message) {
+ const el = document.getElementById("autoSyncStatus");
+ if (el) el.textContent = message;
+}
+
+function time(message) {
+ const el = document.getElementById("autoSyncTime");
+ if (el) el.textContent = message;
+}
+
+function collect() {
+ const data = {};
+ KEYS.forEach(k => {
+  const v = localStorage.getItem(k);
+  if (v !== null) data[k] = v;
+ });
+
+ if (!data.cartoonHistory && data.kfwCinemaHistory) {
+  data.cartoonHistory = data.kfwCinemaHistory;
+ }
+ if (!data.kfwCinemaHistory && data.cartoonHistory) {
+  data.kfwCinemaHistory = data.cartoonHistory;
+ }
+ return data;
+}
+
+async function sync() {
+ if (syncing || !window.KidsSupabaseClient) return;
+ syncing = true;
+
+ try {
+  const client = window.KidsSupabaseClient;
+  const {data,error:authError} = await client.auth.getUser();
+  if (authError) throw authError;
+
+  if (!data.user) {
+   status("Login required for cloud sync.");
+   return;
+  }
+
+  const now = new Date().toISOString();
+  const {error} = await client
+   .from("kids_cloud_backups")
+   .upsert({
+    user_id:data.user.id,
+    backup_data:{
+     version:2,
+     saved_at:now,
+     data:collect()
+    },
+    updated_at:now
+   },{onConflict:"user_id"});
+
+  if (error) throw error;
+
+  lastSync = Date.now();
+  status("✅ Cloud backup updated");
+  time("Last sync: " + new Date().toLocaleString());
+ } catch(e) {
+  status("❌ Sync error: " + e.message);
+ } finally {
+  syncing = false;
+ }
+}
+
+function schedule() {
+ clearTimeout(timer);
+ timer = setTimeout(sync,2500);
+}
+
+function createPanel() {
+ if (!location.pathname.endsWith("parent.html")) return;
+ if (document.getElementById("autoSyncPanel")) return;
+
+ const box = document.createElement("section");
+ box.id = "autoSyncPanel";
+ box.className = "auto-sync-panel";
+ box.innerHTML = `
+  <h3>🔄 Cloud Sync Status</h3>
+  <p id="autoSyncStatus">Waiting for parent login...</p>
+  <small id="autoSyncTime">Automatic sync is starting...</small>
+ `;
+ (document.querySelector("main") || document.body).appendChild(box);
+
+ if (!localStorage.__kidsSyncInstalled) {
+  const originalSet = localStorage.setItem.bind(localStorage);
+  const originalRemove = localStorage.removeItem.bind(localStorage);
+  const originalClear = localStorage.clear.bind(localStorage);
+
+  localStorage.setItem = function(k,v) {
+   originalSet(k,v);
+   if (KEYS.includes(String(k))) schedule();
+  };
+
+  localStorage.removeItem = function(k) {
+   originalRemove(k);
+   if (KEYS.includes(String(k))) schedule();
+  };
+
+  localStorage.clear = function() {
+   originalClear();
+   schedule();
+  };
+
+  localStorage.setItem("__kidsSyncInstalled","1");
+ }
+
+ const clientWait = setInterval(() => {
+  const client = window.KidsSupabaseClient;
+  if (!client) return;
+
+  clearInterval(clientWait);
+
+  client.auth.onAuthStateChange((event,session) => {
+   if (session?.user) {
+    status("✅ Parent logged in. Cloud sync starting...");
+    schedule();
+   } else {
+    status("Login required for cloud sync.");
+   }
+  });
+
+  sync();
+ },500);
+
+ setTimeout(() => clearInterval(clientWait),30000);
+
+ window.addEventListener("focus",schedule);
+ document.addEventListener("visibilitychange",() => {
+  if (!document.hidden) schedule();
+ });
+ window.addEventListener("online",schedule);
+
+ window.addEventListener("beforeunload",() => {
+  clearTimeout(timer);
+ });
+}
+
+if (document.readyState === "loading") {
+ document.addEventListener("DOMContentLoaded",createPanel);
+} else {
+ createPanel();
+}
+})();
+
+
+========== js\kids-profile-cloud-sync.js ==========
+(async function () {
+  "use strict";
+
+  const TABLE = "website_submissions";
+  let timer = null;
+  let running = false;
+
+  async function clientReady() {
+    for (let i = 0; i < 100; i++) {
+      const client = window.db || window.KidsSupabaseClient;
+      if (client && typeof client.from === "function") return client;
+      await new Promise(r => setTimeout(r, 300));
+    }
+    throw new Error("Supabase connection not ready");
+  }
+
+  function readProfiles() {
+    const map = new Map();
+
+    for (const key of ["kidsProfiles", "kidsWorldProfiles"]) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) continue;
+        const parsed = JSON.parse(raw);
+        const list = Array.isArray(parsed)
+          ? parsed
+          : (parsed && Array.isArray(parsed.profiles)
+              ? parsed.profiles
+              : (parsed && typeof parsed === "object"
+                  ? Object.values(parsed) : []));
+
+        for (const p of list) {
+          if (p && p.id != null) {
+            map.set(String(p.id), {
+              ...p,
+              id: String(p.id)
+            });
+          }
+        }
+      } catch (e) {}
+    }
+    return [...map.values()];
+  }
+
+  async function syncProfiles() {
+    if (running) return;
+    running = true;
+
+    try {
+      const client = await clientReady();
+      const profiles = readProfiles();
+
+      if (!profiles.length) return;
+
+      const rows = profiles.map(p => ({
+        page_name: "Kids Profile",
+        form_name: "Kids Profile",
+        user_name: p.name || "Unknown",
+        user_email: null,
+        form_data: {
+          ...p,
+          profile_id: String(p.id),
+          record_type: "kids_profile"
+        },
+        source_url: location.href
+      }));
+
+      const { error } = await client
+        .from(TABLE)
+        .upsert(rows, { onConflict: "profile_id" });
+
+      if (error) throw error;
+
+      console.info("Kids profiles synced:", rows.length);
+    } catch (e) {
+      console.error("Kids profile sync error:", e.message);
+    } finally {
+      running = false;
+    }
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    timer = setTimeout(syncProfiles, 800);
+  }
+
+  const original = Storage.prototype.setItem;
+  Storage.prototype.setItem = function (key, value) {
+    const result = original.call(this, key, value);
+    if (this === localStorage &&
+        ["kidsProfiles", "kidsWorldProfiles"].includes(key)) {
+      schedule();
+    }
+    return result;
+  };
+
+  window.addEventListener("kids-profile-saved", schedule);
+  window.addEventListener("load", schedule);
+  schedule();
+})();
+
+
+========== profile.html ==========
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profiles - Kids Fun World</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#e0f2fe,#fce7f3,#fef3c7);min-height:100vh;color:#243047}
+header{background:linear-gradient(120deg,#4338ca,#7c3aed);color:white;text-align:center;padding:25px 15px}
+header h1{margin:0;font-size:30px}
+main{max-width:850px;margin:30px auto;padding:15px}
+.panel{background:white;padding:25px;border-radius:20px;box-shadow:0 8px 30px #00000012;margin-bottom:22px}
+h2{color:#4338ca;margin-top:0}
+label{display:block;margin:13px 0 6px;font-weight:bold}
+input,select{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:10px;font-size:16px}
+button{border:0;padding:12px 18px;border-radius:10px;color:white;font-weight:bold;cursor:pointer;font-size:15px}
+.save{background:#7c3aed;margin-top:18px;width:100%}
+.open{background:#2563eb}
+.delete{background:#dc2626}
+.home{background:#0f766e;text-decoration:none;color:white;padding:12px 18px;border-radius:10px;display:inline-block}
+.profile-card{border:1px solid #e2e8f0;border-radius:15px;padding:18px;margin:14px 0;background:#fafafa}
+.profile-card h3{margin:0 0 8px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+#profileMessage{font-weight:bold;color:#15803d}
+.empty{text-align:center;padding:25px;color:#64748b}
+</style>
+</head>
+<body>
+<header>
+<h1>🌈 Kids Fun World</h1>
+<p>Manage Your Child Profiles</p>
+</header>
+
+<main>
+<section class="panel">
+<h2>✨ Create New Profile</h2>
+<label for="childName">Child Name</label>
+<input id="childName" type="text" maxlength="30" placeholder="Enter child name">
+
+<label for="childAge">Child Age</label>
+<input id="childAge" type="number" min="4" max="14" placeholder="Age 4 to 14">
+
+<label for="childAvatar">Choose Avatar</label>
+<select id="childAvatar">
+<option value="🦊">🦊 Fox</option>
+<option value="🐼">🐼 Panda</option>
+<option value="🐯">🐯 Tiger</option>
+<option value="🦁">🦁 Lion</option>
+<option value="🐰">🐰 Rabbit</option>
+<option value="🐻">🐻 Bear</option>
+<option value="🐸">🐸 Frog</option>
+<option value="🦄">🦄 Unicorn</option>
+</select>
+
+<button class="save" id="saveProfile" type="button">💾 Save Profile</button>
+<p id="profileMessage" role="status"></p>
+</section>
+
+<section class="panel">
+<h2>👨‍👩‍👧 My Saved Profiles</h2>
+<div id="profileList"></div>
+<br>
+<a class="home" href="index.html">🏠 Back to Home</a>
+</section>
+</main>
+
+<script>
+(function(){
+"use strict";
+
+const $ = id => document.getElementById(id);
+
+function read(key){
+    try{
+        const value=JSON.parse(localStorage.getItem(key)||"[]");
+        return Array.isArray(value)?value:[];
+    }catch(e){return [];}
+}
+
+function save(key,value){
+    localStorage.setItem(key,JSON.stringify(value));
+}
+
+function render(){
+    const list=$("profileList");
+    const profiles=read("kidsProfiles");
+    list.replaceChildren();
+
+    if(!profiles.length){
+        const empty=document.createElement("div");
+        empty.className="empty";
+        empty.textContent="No saved profiles yet. Create your first profile above!";
+        list.appendChild(empty);
+        return;
+    }
+
+    profiles.forEach(profile=>{
+        const card=document.createElement("div");
+        card.className="profile-card";
+
+        const heading=document.createElement("h3");
+        heading.textContent=(profile.avatar||profile.icon||"🦊")+" "+profile.name;
+
+        const age=document.createElement("p");
+        age.textContent="Age: "+profile.age;
+
+        const actions=document.createElement("div");
+        actions.className="actions";
+
+        const open=document.createElement("button");
+        open.type="button";
+        open.className="open";
+        open.textContent="👤 Open My Profile";
+        open.addEventListener("click",function(){
+            localStorage.setItem("kidsActiveProfile",String(profile.id));
+            const world=read("kidsWorldProfiles").filter(p=>String(p.id)!==String(profile.id));
+            world.push(profile);
+            save("kidsWorldProfiles",world);
+            location.href="index.html";
+        });
+
+        const del=document.createElement("button");
+        del.type="button";
+        del.className="delete";
+        del.textContent="🗑️ Delete Profile";
+
+        del.addEventListener("click",function(){
+            const current=read("kidsProfiles");
+            const found=current.find(p=>String(p.id)===String(profile.id));
+
+            if(!found){
+                alert("Profile not found. Refresh and try again.");
+                render();
+                return;
+            }
+
+            if(!confirm("Are you sure you want to permanently delete "+found.name+"'s profile?"))return;
+
+            try{
+                save("kidsProfiles",current.filter(p=>String(p.id)!==String(profile.id)));
+
+                const world=read("kidsWorldProfiles");
+                save("kidsWorldProfiles",world.filter(p=>String(p.id)!==String(profile.id)));
+
+                if(String(localStorage.getItem("kidsActiveProfile"))===String(profile.id)){
+                    localStorage.removeItem("kidsActiveProfile");
+                }
+
+                if(window.KidsProfiles){
+                    window.KidsProfiles.profiles=read("kidsProfiles");
+                }
+
+                $("profileMessage").textContent=found.name+"'s profile deleted successfully!";
+                render();
+            }catch(error){
+                alert("Could not delete profile: "+error.message);
+            }
+        });
+
+        actions.append(open,del);
+        card.append(heading,age,actions);
+        list.appendChild(card);
+    });
+}
+
+$("saveProfile").addEventListener("click",function(){
+    const name=$("childName").value.trim();
+    const age=Number($("childAge").value);
+    const avatar=$("childAvatar").value;
+
+    if(!name||!Number.isInteger(age)||age<4||age>14){
+        $("profileMessage").textContent="Please enter a name and age between 4 and 14.";
+        return;
+    }
+
+    const profiles=read("kidsProfiles");
+    const profile={
+        id:Date.now().toString()+Math.random().toString(36).slice(2,7),
+        name:name,
+        age:age,
+        avatar:avatar,
+        icon:avatar
+    };
+
+    profiles.push(profile);
+
+    try{
+        save("kidsProfiles",profiles);
+        const world=read("kidsWorldProfiles");
+        world.push(profile);
+        save("kidsWorldProfiles",world);
+
+        localStorage.setItem("kidsActiveProfile",String(profile.id));
+        location.href="index.html";
+    }catch(error){
+        $("profileMessage").textContent="Could not save: "+error.message;
+    }
+});
+
+render();
+})();
+</script>
+<script src="js/website-submissions.js"></script>
+<script src="js/supabase-credentials.js"></script>
+<script src="js/kids-profile-cloud-sync.js"></script>
+</body>
+</html>
+
+
+
